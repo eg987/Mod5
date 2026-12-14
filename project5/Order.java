@@ -13,58 +13,58 @@ public class Order {
     String customerName;
     int customerNumber;
     String productName;
-    int quanityOrdered;
+    int quantityOrdered;
     double unitPrice;
     private NumberFormat formatter = NumberFormat.getCurrencyInstance();
-  
+
   /**default constrctor for Order class */
-  public Order() {
-  }
-  
-  /**constructor with paramaters for Order's instance variables 
+    public Order() {
+    }
+
+    /**constructor with paramaters for Order's instance variables 
      * @param customerName   name of the customer placing the order
      * @param customerNumber customer ID number
      * @param productName    name of product orderd
      * @param quantityOrdered number of units ordered
      * @param unitPrice      price for a single unit of the product
   */
-  public Order(String customerName, int customerNumber, String productName,
-                 int quantityOrdered, double unitPrice) {
-                  this();
-                  this.customerName = customerName;
-                  this.customerNumber = customerNumber;
-                  this.productName = productName;
-                  this.quantityOrdered = quantityOrdered;
-                  this.unitPrice = unitPrice; }
-  /**
+    public Order(String customerName, int customerNumber, String productName,
+                    int quantityOrdered, double unitPrice) {
+                    this();
+                    this.customerName = customerName;
+                    this.customerNumber = customerNumber;
+                    this.productName = productName;
+                    this.quantityOrdered = quantityOrdered;
+                    this.unitPrice = unitPrice; }
+    /**
      * Calculates the total price of the order based on quantity ordered and unit price.
      * 
      * @return calculated order total
      */
-  public double calculateTotalPrice() {
-    double orderTotal = quanityOrdered * unitPrice;
+    public double calculateTotalPrice() {
+    double orderTotal = quantityOrdered * unitPrice;
     return orderTotal;
-  }
-  /**returns a string detailing information about and total cost of a specific order  
+    }
+    /**returns a string detailing information about and total cost of a specific order  
    * 
    * @return string of order details
   */
-  public String toString() {
+    public String toString() {
     return //formatted msg
     "Customer: #" + customerNumber + ", " + customerName + "%n " + "ordered " 
-            + quanityOrdered + " " + productName+ " for " 
+            + quantityOrdered + " " + productName+ " for " 
             + formatter.format(unitPrice) + " each, for a total of " 
             + formatter.format(calculateTotalPrice());
     
-  }
-  /* 
-  String nl = System.lineSeparator();
+    }
+    /* 
+    String nl = System.lineSeparator();
     return "Customer:  #" + customerNumber + ", " + customerName + nl
-         + "Item Ordered: " + productName + nl
-         + "Unit Price: " + formatter.format(unitPrice) + nl
-         + "Quantity Ordered: " + quantityOrdered + nl
-         + "Total: " + formatter.format(calculateTotal());}
+            + "Item Ordered: " + productName + nl
+            + "Unit Price: " + formatter.format(unitPrice) + nl
+            + "Quantity Ordered: " + quantityOrdered + nl
+            + "Total: " + formatter.format(calculateTotal());}
 }
   */
-  
+
 }
