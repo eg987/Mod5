@@ -157,7 +157,7 @@ DOES:
 
 * overrides calculateTotalPrice() { return super.calculateTotalPrice + 	shippingCharge}; 
 * constructor (default AND one with a param for each instance var, 	including shipping)
-* \*note constructor with params (calls this(); if shipping = true: 	shippingCharge= calculateShippingCharge()
+* \*note constructor with params (calls super(5params); boolean shipping; if shipping = true: 	shippingCharge= calculateShippingCharge()
 * calculateShippingCharge() OR calculateShippingCharge(quantityOrdered) made into separate method{ 
 
 	if (quantityOrdered >= 1 && quantityOrdered <= 3) {
