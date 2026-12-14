@@ -1,0 +1,28 @@
+package java111.project5;
+
+/**
+ * Tests for Part 2 Project 5
+ * Compiled and Run using the commands: 
+ *   javac -d classes src/java111/project5/*.java OR [./compile5.sh] 
+ *   
+ *   and 
+ * java -cp classes java111.project5.OrderTest OR [./run5.sh OrderTest] 
+ * 
+ * @author eg987
+ */
+public class OrderTest {
+    public static void main(String[] args) {
+        Order order = new Order("Ada", 101, "Mechanical Pencil", 4, 2.50);
+
+        String expectedToString = "Customer: #101, Ada ordered 4 Mechanical Pencil for $2.50 each, for a total of $10.00";
+        String actualToString = order.toString();
+
+        if (expectedToString.equals(actualToString)) {
+            System.out.println("PASS: toString() matched");
+        } else {
+            System.out.println("FAIL: toString() did not match");
+            System.out.println("Expected: " + expectedToString);
+            System.out.println("Actual:   " + actualToString);
+        }
+    }
+}
