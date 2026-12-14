@@ -3,7 +3,7 @@ package java111.project5;
 /**
  * Tests for Part 2 Project 5
  * Compiled and Run using the commands: 
- *   javac -d classes src/java111/project5/*.java OR [./compile5.sh] 
+ *   javac -classpath classes -d classes src/java111/project5/*.java OR [./compile5.sh] 
  *   
  *   and 
  * java -cp classes java111.project5.OrderTest OR [./run5.sh OrderTest] 

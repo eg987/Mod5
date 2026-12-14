@@ -1,7 +1,6 @@
 package java111.project5;
 
 import java.text.*;
-import java.util.*;
 
 /**
  * Responsible for returning information about an individual pizza based on size

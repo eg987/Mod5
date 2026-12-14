@@ -2,8 +2,8 @@ package java111.project5;
 /**
  * Driver for Part 1 of Project 5, Launches Pizza Application
  * Compiled and Run using the commands: 
- *   javac -d classes src/java111/project5/*.java OR [./compile5.sh] 
- *   
+ * javac -classpath classes -d classes src/java111/project5/*.java OR [./compile5.sh] 
+ * 
  *   and 
  * java -cp classes java111.project5.PizzaDriver OR [./run5.sh PizzaDriver] 
  * 
