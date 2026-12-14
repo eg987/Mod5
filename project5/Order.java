@@ -46,26 +46,17 @@ public class Order {
     double orderTotal = quantityOrdered * unitPrice;
     return orderTotal;
     }
-    /**returns a string detailing information about and total cost of a specific order  
+    /**returns a string detailing information about item, quantity and total cost of a specific order  
    * 
    * @return string of order details
   */
     public String toString() {
-    return //formatted msg
+    return 
     "Customer #" + customerNumber + ": " + customerName + ", " + "ordered " 
             + quantityOrdered + " " + productName+ " for " 
             + formatter.format(unitPrice) + " each, for a total of " 
             + formatter.format(calculateTotalPrice());
     
     }
-    /* 
-    String nl = System.lineSeparator();
-    return "Customer:  #" + customerNumber + ", " + customerName + nl
-            + "Item Ordered: " + productName + nl
-            + "Unit Price: " + formatter.format(unitPrice) + nl
-            + "Quantity Ordered: " + quantityOrdered + nl
-            + "Total: " + formatter.format(calculateTotal());}
-}
-  */
 
 }
