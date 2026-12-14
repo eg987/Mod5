@@ -52,10 +52,10 @@ If quantity ordered is 10 or more, the charge is $7.00
 -Create a class for processing orders with these features:
 
 --An ArrayList instance variable that will hold orders.
---A run() method that calls the other processing methods.
+--A run() method that calls the other OrderProcessing methods.
 --A method that instantiates several objects from the superclass and the subclass and adds them to the ArrayList. Populate each object using the constructor.
 --A method that loops through the ArrayList of orders and displays the order report.
-Create a Test Drive/Launcher class that instantiates an object from the processing class and calls the run method.
+Create a Test Drive/Launcher class that instantiates an object from the OrderProcessing class and calls the run method.
 
 
 ### OTHER:
@@ -92,12 +92,16 @@ Create a Test Drive/Launcher class that instantiates an object from the processi
 
 
 
-#### Part 2
+#### Part 2 Checklist
 
 []-add package java.project5 to all files
 
 []-add Javadoc comments to all classes and methods
 
+[] - tests for all calculations and output methods in each class:
+    [x] Order Class
+    [] Shipped Order
+    [] OrderProcessing
 
 
 ##### Classes
@@ -112,7 +116,7 @@ Create a Test Drive/Launcher class that instantiates an object from the processi
 
 \_Order
   \_ShippedOrder
-\_Processing
+\_OrderProcessing
 \_OrdersLauncher
 
 #### Tests Needed
@@ -125,7 +129,7 @@ From Order class: calculateTotalPrice(), toString()
 
 From ShippedOrder: calculateTotalPrice(); calculateShippingCharge() AND/OR calculateShippingCharge(quantityOrdered);
 
-From Processing class: display():
+From OrderProcessing class: display():
 
 From OrdersLauncher: n/a
 
@@ -200,13 +204,13 @@ if (quantityOrdered < 1) {
 
 
 
-Processing class
+OrderProcessing class
 
 KNOWS: ArrayList to hold orders
 
 DOES: 
 
-* run()- calls other processing methods
+* run()- calls other OrderProcessing methods
 * createOrders() - instantiates several objects from superclass Order and subclass ShippedOrder, adds items to the ArrayList (populate each obj using constructor with params)
 * display() - loops through ArrayList of orders objects to display report
 
@@ -216,7 +220,7 @@ DOES:
 
 OrderLauncher
 
-\-test drive class to create a processing item and calls run()
+\-test drive class to create a OrderProcessing item and calls run()
 
 
 
