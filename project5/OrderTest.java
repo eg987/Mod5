@@ -13,9 +13,9 @@ package java111.project5;
 public class OrderTest {
     public static void main(String[] args) {
         System.out.println("=====ORDER CLASS UNIT TESTS=====");
-        Order order = new Order("Ada", 101, "Mechanical Pencil", 4, 2.50);
+        Order order = new Order("Ada L.", 101, "Mechanical Pencil(s)", 4, 2.50);
 
-        String expectedToString = "Customer: #101, Ada ordered 4 Mechanical Pencil for $2.50 each, for a total of $10.00";
+        String expectedToString = "Customer #101: Ada L., ordered 4 Mechanical Pencil(s) for $2.50 each, for a total of $10.00";
         String actualToString = order.toString();
         double expectedPrice = 10.00;
         double actualPrice = order.calculateTotalPrice();
