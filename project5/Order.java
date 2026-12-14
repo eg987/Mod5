@@ -51,7 +51,10 @@ public class Order {
   */
   public String toString() {
     return //formatted msg
-    "Customer: #" + customerNumber + ", " + customerName + "%n " + "ordered " + quanityOrdered + " " + productName+ " for " + formatter.format(unitPrice) + " each, for a total of " + formatter.format(calculateTotalPrice());
+    "Customer: #" + customerNumber + ", " + customerName + "%n " + "ordered " 
+            + quanityOrdered + " " + productName+ " for " 
+            + formatter.format(unitPrice) + " each, for a total of " 
+            + formatter.format(calculateTotalPrice());
     
   }
   /* 
