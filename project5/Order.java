@@ -1,4 +1,7 @@
 package java111.project5;
+
+import java.text.NumberFormat;
+
 /**Represents a customer order of one item. Acts as a superclass to 
  * ShippedOrder. Holds data for customer and product details. 
  * Calculates oder total. Overrides the toString() method to output 
@@ -12,13 +15,15 @@ public class Order {
     String productName;
     int quanityOrdered;
     double unitPrice;
+    double orderTotal; //do i need to set these in constructors?
+    private NumberFormat formatter = NumberFormat.getCurrencyInstance();
   
   /**default constrctor for Order class */
   public Order() {
   }
   
   /**constructor with paramaters for Order's instance variables 
-   * * @param customerName   name of the customer placing the order
+     * @param customerName   name of the customer placing the order
      * @param customerNumber customer ID number
      * @param productName    name of product orderd
      * @param quantityOrdered number of units ordered
@@ -30,12 +35,24 @@ public class Order {
                   this.customerName = customerName;
                   this.customerNumber = customerNumber;
                   this.productName = productName;
-                  this.quanityOrdered = quantityOrdered;
+                  this.quantityOrdered = quantityOrdered;
                   this.unitPrice = unitPrice; }
-  
-  
-  
-  
+  /**
+     * Calculates the total price of the order based on quantity ordered and unit price.
+     * 
+     * @return calculated order total
+     */
+  public double calculateTotalPrice() {
+    orderTotal = quanityOrdered * unitPrice;
+    return orderTotal;
+  }
+  /**returns a string detailing information about and total cost of a specific order  
+   * 
+   * @return string of order details
+  */
+  public String toString() {
+    
+  }
   
   
   
