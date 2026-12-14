@@ -6,7 +6,9 @@
       double var10001 = this.prices[this.index];
       return "The price is " + this.formatter.format(var10001);}
 
+## Constants
 ShippedOrder 6-parameter constructor calls
+use constants tiers/rates instead of hardcoded quanitities and prices
   method(......)
       super(customerName, customerNumber, productName, quantityOrdered, unitPrice);
       this.shipping = shipping;
