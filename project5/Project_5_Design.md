@@ -1,25 +1,68 @@
-Project 5 Design
+# Project 5 Design
 
-Create a packaged Java application that processes purchase orders, uses inheritance, and includes Javadoc documentation for the project classes and methods.
+## OBJECTIVE: 
+Create a packaged Java application that processes purchase orders, uses inheritance, and includes Javadoc documentation for the project classes and methods. 
 
+## OVERVIEW: 
+This project will focus on more advanced inheritance and polymorphism, packaging Java class files, and adding good documentation to the source code.
 
-
-
-
-Goals
-
-Part 1: package an existing application
-
-Part 2: create purchase orders then process them (no user interaction required)
-
-
-
-\*\*format prices, 
+## OUTCOMES: 
+* Package Java project files and organize code correctly.
+* Use constructors, inheritance, and method overriding appropriately.
+* Document code using Javadoc.
+* Write code that meets specified standards.
 
 
+## PART 1
+### GOAL: package an existing application
+### REQUIREMENTS:
+-files include PizzaChoice.java, PizzaDriver.java, SelectPizza.java
+-Add the correct code to these files so that they are part of the java111.project5 package.
+-Add javadoc comments to all the classes and methods.
+-Compile and run this application. The class to run is the PizzaDriver class.
+-In the javadoc comment for the class PizzaDriver include the commands you used to compile and run this application.
+
+## Part 2: 
+### GOAL: create purchase orders then process them (no user interaction required)
+
+### REQUIREMENTS:
+-All classes for this part of the project must be packaged in the java111.project5 package.
+-All classes and methods in the entire project must have proper javadoc comments.
+
+-Create a class that performs order processing for an item.
+
+-This class needs to know a customer name, customer number, product name, quantity ordered, and unit price.
+-The class needs to calculate the total price and to display the order (use a toString() method here).
+-This class should have a constructor that has a parameter for each instance variable.
+Create a class that subclasses the first class.
+
+-This class will include a shipping indicator (a boolean indicating whether the order should be shipped to the customer).
+-This class overrides the calculate method from the superclass:
+-This method first calls on the superclass method to perform the basic calculations. It then adds the shipping charge calculation.
+-This class will also have a constructor with a parameter for each instance variable of the superclass and for the shipping indicator of this class. It will call the superclass constructor and pass all the relevant data to it and then set the shipping charge if the shipping indicator is true.
+
+-This is how to calculate the shipping charge:
+
+If quantity ordered is 1-3, the charge is $1.50
+If quantity ordered is 4-6, the charge is $3.00
+If quantity ordered is 7-9, the charge is $6.00
+If quantity ordered is 10 or more, the charge is $7.00
+(See below for sample output.)
+
+-Create a class for processing orders with these features:
+
+--An ArrayList instance variable that will hold orders.
+--A run() method that calls the other processing methods.
+--A method that instantiates several objects from the superclass and the subclass and adds them to the ArrayList. Populate each object using the constructor.
+--A method that loops through the ArrayList of orders and displays the order report.
+Create a Test Drive/Launcher class that instantiates an object from the processing class and calls the run method.
 
 
+OTHER:
+1) format prices, 
+2) Javadoc: Be sure to properly document every class, method, constructor, etc., in your project with thorough javadoc comments. Remember to include @param, @return, @throws or @exception, and @author, where appropriate.
 
+2Generate the javadoc site and include a screenshot in your submission showing the successful run of the javadoc command. Include a screenshot of at least one of the generated javadoc pages.
 
 
 
@@ -83,54 +126,54 @@ From OrdersLauncher: n/a
 
 Order class: performs order processing for an item
 
-&#x09;KNOWS: String customerName, String productName, int 	quantityOrdered, double unitPrice;
+KNOWS: String customerName, String productName, int 	quantityOrdered, double unitPrice;
 
 
 
-&#x09;DOES: calculateTotalPrice, toString()\[used to display order], constructor default, AND (one with a param for each instance var)
+DOES: calculateTotalPrice(), toString()\[used to display order], constructor default, AND (one with a param for each instance var)
 
 
 
-&#x09;Tests needed: calculateTotalPrice(), toString()\* make sure to format currency, \~constructors?
+Tests needed: calculateTotalPrice(), toString()\* make sure to format currency, \~constructors?
 
 
 
 ShippedOrder class extends Order
 
-&#x09;KNOWS: Boolean shipping, 
+;KNOWS: Boolean shipping, 
 
 
 
-&#x09;DOES:
+DOES:
 
 * overrides calculateTotalPrice() { return super.calculateTotalPrice + 	shippingCharge}; 
 * constructor (default AND one with a param for each instance var, 	including shipping)
 * \*note constructor with params (calls this(); if shipping = true: 	shippingCharge= calculateShippingCharge()
 * calculateShippingCharge() OR calculateShippingCharge(quantityOrdered) made into separate method{ 
 
-&#x09;	if (1 <= quantityOrdered <= 3) {
+	if (1 <= quantityOrdered <= 3) {
 
-&#x09;		shippingCharge = 1.50}
+		shippingCharge = 1.50}
 
-&#x09;	//could probably just have <= 6
+	//could probably just have <= 6
 
-&#x09;	else if ~~4 <=~~ quantityOrdered <= 6 {
+	else if ~~4 <=~~ quantityOrdered <= 6 {
 
-&#x09;		shippingCharge = 3.00
+		shippingCharge = 3.00
 
-&#x09;	else if ~~7 <=~~ quantityOrdered <= 9 {
+	else if ~~7 <=~~ quantityOrdered <= 9 {
 
-&#x09;		shippingCharge = 6.00
+		shippingCharge = 6.00
 
-&#x09;	else if  quantityOrdered <= 10 {
+	else if  quantityOrdered <= 10 {
 
-&#x09;		shippingCharge = 7.00}
+		shippingCharge = 7.00}
 
-&#x09;	else {
+	else {
 
-&#x09;	shippingCharge = 0;
+	shippingCharge = 0;
 
-&#x09;}	
+}	
 
 
 
@@ -138,9 +181,9 @@ ShippedOrder class extends Order
 
 Processing class
 
-&#x09;KNOWS: ArrayList to hold orders
+KNOWS: ArrayList to hold orders
 
-&#x09;DOES: 
+DOES: 
 
 * run()- calls other processing methods
 * createOrders() - instantiates several objects from superclass Order and subclass ShippedOrder, adds items to the ArrayList (populate each obj using constructor with params)
