@@ -15,7 +15,6 @@ public class Order {
     String productName;
     int quanityOrdered;
     double unitPrice;
-    double orderTotal; //do i need to set these in constructors?
     private NumberFormat formatter = NumberFormat.getCurrencyInstance();
   
   /**default constrctor for Order class */
@@ -43,7 +42,7 @@ public class Order {
      * @return calculated order total
      */
   public double calculateTotalPrice() {
-    orderTotal = quanityOrdered * unitPrice;
+    double orderTotal = quanityOrdered * unitPrice;
     return orderTotal;
   }
   /**returns a string detailing information about and total cost of a specific order  
@@ -51,9 +50,18 @@ public class Order {
    * @return string of order details
   */
   public String toString() {
+    return //formatted msg
+    "Customer: #" + customerNumber + ", " + customerName + "%n " + "ordered " + quanityOrdered + " " + productName+ " for " + formatter.format(unitPrice) + " each, for a total of " + formatter.format(calculateTotalPrice());
     
   }
-  
-  
+  /* 
+  String nl = System.lineSeparator();
+    return "Customer:  #" + customerNumber + ", " + customerName + nl
+         + "Item Ordered: " + productName + nl
+         + "Unit Price: " + formatter.format(unitPrice) + nl
+         + "Quantity Ordered: " + quantityOrdered + nl
+         + "Total: " + formatter.format(calculateTotal());}
+}
+  */
   
 }
