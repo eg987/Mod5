@@ -37,7 +37,8 @@ public class Order {
                     this.quantityOrdered = quantityOrdered;
                     this.unitPrice = unitPrice; }
     /**
-     * Calculates the total price of the order based on quantity ordered and unit price.
+     * Calculates the total price of the order based on quantity ordered and 
+     * unit price.
      * 
      * @return calculated order total
      */
