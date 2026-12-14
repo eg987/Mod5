@@ -58,12 +58,21 @@ If quantity ordered is 10 or more, the charge is $7.00
 Create a Test Drive/Launcher class that instantiates an object from the processing class and calls the run method.
 
 
-OTHER:
+### OTHER:
 1) format prices, 
-2) Javadoc: Be sure to properly document every class, method, constructor, etc., in your project with thorough javadoc comments. Remember to include @param, @return, @throws or @exception, and @author, where appropriate.
+2a) Javadoc: Be sure to properly document every class, method, constructor, etc., in your project with thorough javadoc comments. Remember to include @param, @return, @throws or @exception, and @author, where appropriate.
 
-2Generate the javadoc site and include a screenshot in your submission showing the successful run of the javadoc command. Include a screenshot of at least one of the generated javadoc pages.
+2b) Generate the javadoc site and include a screenshot in your submission showing the successful run of the javadoc command. Include a screenshot of at least one of the generated javadoc pages.
 
+### RUBRIC
+*Code uses only techniques shown in class.
+*Program meets all specifications and requirements described in the instructions.
+*Code is committed regularly with clear, meaningful commit messages that reflect progress.
+*Code follows all relevant course coding standards.
+*Code uses constants rather than "hard-coding" values.
+*Program contains small, single-purpose methods.
+*All currency is properly formatted to the penny: $40.00.
+*All classes and methods are thorouhgly documented with proper javadoc, including @param, @return, and @throws when applicable.
 
 
 
@@ -126,7 +135,7 @@ From OrdersLauncher: n/a
 
 Order class: performs order processing for an item
 
-KNOWS: String customerName, String productName, int 	quantityOrdered, double unitPrice;
+KNOWS: String customerName, int customerNumber, String productName, int quantityOrdered, double unitPrice;
 
 
 
@@ -151,21 +160,21 @@ DOES:
 * \*note constructor with params (calls this(); if shipping = true: 	shippingCharge= calculateShippingCharge()
 * calculateShippingCharge() OR calculateShippingCharge(quantityOrdered) made into separate method{ 
 
-	if (1 <= quantityOrdered <= 3) {
+	if (quantityOrdered >= 1 && quantityOrdered <= 3) {
 
 		shippingCharge = 1.50}
 
 	//could probably just have <= 6
 
-	else if ~~4 <=~~ quantityOrdered <= 6 {
+	else if quantityOrdered >= 4 && quantityOrdered <= 6 {
 
 		shippingCharge = 3.00
 
-	else if ~~7 <=~~ quantityOrdered <= 9 {
+	else if quantityOrdered >= 7 && quantityOrdered <= 9 {
 
 		shippingCharge = 6.00
 
-	else if  quantityOrdered <= 10 {
+	else if  quantityOrdered >= 10 {
 
 		shippingCharge = 7.00}
 
@@ -175,6 +184,18 @@ DOES:
 
 }	
 
+or can write like this, make sure quantity is int and do do <1 check 
+if (quantityOrdered < 1) {
+    // checks for 0 or negative
+} else if (quantityOrdered <= 3) {
+    // 1 to 3
+} else if (quantityOrdered <= 6) {
+    // 4 to 6
+} else if (quantityOrdered <= 9) {
+    // 7 to 9
+} else {
+    // 10 or more
+}
 
 
 
