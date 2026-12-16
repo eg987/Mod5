@@ -30,11 +30,17 @@ public class ChallengeDriver {
     System.out.println(bat.sumDouble(25,40));
     System.out.println();
     
-    bat.displaydoubleX();
+    bat.displaydoubleXHeader();
     bat.doubleX("cxxe");
     bat.doubleX("axanXXe");
     bat.doubleX("XbxxWwxx");
     bat.doubleX("jXXcdeXw");
+    System.out.println();
+    
+    bat.displayFrontTimesHeader();
+    bat.frontTimes("ChaChing", 4);
+    bat.frontTimes("Flamingo", 2);
+    bat.frontTimes("Go", 5);
   }
 
 }

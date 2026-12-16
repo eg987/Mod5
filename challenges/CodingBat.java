@@ -56,12 +56,21 @@ public class CodingBat {
      * @return the front section of the String str, repeated n times.
      */
     public String frontTimes(String str, int n) {
-        return "hello";
+        String input = str;
+        if (n >= 3) {
+            return input.substring(0, 2);
+        } else if (n > 0) {
+            int index2 = input.length();
+            String substring = input.substring(0, (index2));
+            return (substring.repeat(n));
+        } else {
+            return "Not enough letters in the String :(. Try again.";
+        }
     }
 
     /**
      * Challenge: Given a string, return true if the first instance of "x" in the
-     * string is immediately followed by another "x". Outputs corresponding results 
+     * string is immediately followed by another "x". Outputs corresponding results
      * in the treminal before returning true/false.
      * 
      * @param str a string containing multiple "x"s
@@ -77,16 +86,19 @@ public class CodingBat {
         if (nextLetter == target) {
             System.out.print(input + ": Double 'xx' found starting at index #" + xIndexZero + ": 'x");
             System.out.println((char) (nextLetter) + "'.");
-            
+
             return true; // debug line
         } else {
-            System.out.println(input + ": No double 'xx' found. First x starting at index #" + xIndexZero + " is not followed by another 'x'. ");
-             // debug line
+            System.out.println(input + ": No double 'xx' found. First x starting at index #" + xIndexZero
+                    + " is not followed by another 'x'. ");
+            // debug line
             return false;
 
         }
 
     }
+
+    /** Outputs a header for the diff21() method */
     public void displayDiff21Header() {
         System.out.println("=======Challenge: diff21(n)=======\n"
                 + "if n <= 21, returns the absolute difference of n and 21,\n"
@@ -94,18 +106,29 @@ public class CodingBat {
         System.out.println("==================================");
     }
 
+    /** Outputs a header for sumDouble() method */
     public void displaySumDoubleHeader() {
         System.out.println("======Challenge: sumDouble()======\n"
                 + "if values A and B are different, returns the sum of (A + B)\n"
                 + "otherwise returns twice their sum.");
         System.out.println("==================================");
     }
-    
-    public void displaydoubleX() {
+
+    /** Outputs a header for the doubleX() method */
+    public void displaydoubleXHeader() {
         System.out.println("========Challenge: doubleX========\n"
                 + "Given a string, returns true if the first instance of 'x'/n"
                 + "in the string is immediately followed by another 'x'.\n"
                 + "Displays output for both true and false results.");
+        System.out.println("==================================");
+    }
+
+    /** Outputs a header for the frontTimes() method */
+    public void displayFrontTimesHeader() {
+        System.out.println("======Challenge: frontTimes()======\n"
+                + "Given a string, and a non-negative int n, Returns n copies of the 'front'/n"
+                + " of the string the front of the string. (The front of the string is /n"
+                + "considered to be the first <= 3 chars of the string");
         System.out.println("==================================");
     }
 }

@@ -15,7 +15,7 @@ Tag your instructor so they receive an issue notification: @pawaitemadisoncolleg
     Formatting and organization was a bit of a hurdle in the beginning since I needed to figure out how exactly I wanted to group and display all my work. For the small projects, I created one class and made each "problem" or challenge a method. I also made a separate display method that output a nice header for each problem, so I could more cleanly call those in the launcher.
 
     Knowing of or finding the correct methods (without ruining the challenge!) required searching docs carefully for certain terms, and carefully and specifically crafted searches or using engines like duckduckgo so AI wouldn't automatically answer the problem. (searching "String methods that return first instance of a character")
-    
+
 3. What did you learn by completing this challenge?
     This was a good exercise for many of the key skills of the course, but "in the wild". I especially found meaningful practicing the design doc and javadoc commenting type skills, even on a smaller scale. There is a lot to consider of whether something belongs to a class or method, how best to not repeat yourself; for comments, breaking down exactly which part of the directions are the key aspects of the method, params, returns, etc. while still adhereing to all the conventions. It was the first time coming at all this more loosely aimed, without demos, etc. So even though the logic in the methods is less layered than what I have been doing in some of our later units (not multiple classes etc.), it still stretched me in many areas. In class we have had a lot of nice firm boundaries that have widened with care, given relevant demos. These are a lot more open and that itself is a type of challenge, when given so many options or choices. 
 
@@ -100,6 +100,8 @@ doubleX("xxxxx") → true
 inputString = input
 string.charAt(index)
 other: Character.isLetter() to verify whether it is a letter:
+
+## Warm-Up 
 ### frontTimes
 [https://codingbat.com/prob/p101475]
 Given a string and a non-negative int n, we'll say that the front of the string is the first 3 chars, or whatever is there if the string is less than length 3. Return n copies of the front;
@@ -108,3 +110,9 @@ Given a string and a non-negative int n, we'll say that the front of the string 
 frontTimes("Chocolate", 2) → "ChoCho"
 frontTimes("Chocolate", 3) → "ChoChoCho"
 frontTimes("Abc", 3) → "AbcAbcAbc"
+
+#### design
+input = parameter string
+if n>= 3: return 3* the substring [input.substring(index(0),index(2))];
+else if n > 0: return n * substring (index 0, index n-length);
+if n <= 0: return you didn't give us anything to print :( try again.
