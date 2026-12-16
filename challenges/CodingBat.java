@@ -126,8 +126,8 @@ public class CodingBat {
     /** Outputs a header for the frontTimes() method */
     public void displayFrontTimesHeader() {
         System.out.println("======Challenge: frontTimes()======\n"
-                + "Given a string, and a non-negative int n, Returns n copies of the 'front'/n"
-                + " of the string the front of the string. (The front of the string is /n"
+                + "Given a string, and a non-negative int n, Returns n copies of the 'front'\n"
+                + "of the string the front of the string. (The front of the string is\n"
                 + "considered to be the first <= 3 chars of the string");
         System.out.println("==================================");
     }
