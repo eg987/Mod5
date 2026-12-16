@@ -61,8 +61,8 @@ public class CodingBat {
 
     /**
      * Challenge: Given a string, return true if the first instance of "x" in the
-     * string is
-     * immediately followed by another "x".
+     * string is immediately followed by another "x". Outputs corresponding results 
+     * in the treminal before returning true/false.
      * 
      * @param str a string containing multiple "x"s
      * @return true if the first instance of the char "x" or "X" is immediately
@@ -80,7 +80,7 @@ public class CodingBat {
             
             return true; // debug line
         } else {
-            System.out.println(input + ": No double 'xx' found. First x starting at index #" + xIndexZero + "is not followed by another 'x'. ");
+            System.out.println(input + ": No double 'xx' found. First x starting at index #" + xIndexZero + " is not followed by another 'x'. ");
              // debug line
             return false;
 
@@ -95,9 +95,17 @@ public class CodingBat {
     }
 
     public void displaySumDoubleHeader() {
-        System.out.println("=======Challenge:sumDouble()=======\n"
+        System.out.println("======Challenge: sumDouble()======\n"
                 + "if values A and B are different, returns the sum of (A + B)\n"
                 + "otherwise returns twice their sum.");
+        System.out.println("==================================");
+    }
+    
+    public void displaydoubleX() {
+        System.out.println("========Challenge: doubleX========\n"
+                + "Given a string, returns true if the first instance of 'x'/n"
+                + "in the string is immediately followed by another 'x'.\n"
+                + "Displays output for both true and false results.");
         System.out.println("==================================");
     }
 }

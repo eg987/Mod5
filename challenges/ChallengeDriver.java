@@ -30,6 +30,7 @@ public class ChallengeDriver {
     System.out.println(bat.sumDouble(25,40));
     System.out.println();
     
+    bat.displaydoubleX();
     bat.doubleX("cxxe");
     bat.doubleX("axanXXe");
     bat.doubleX("XbxxWwxx");
