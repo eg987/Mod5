@@ -38,9 +38,9 @@ public class ChallengeDriver {
     System.out.println();
     
     bat.displayFrontTimesHeader();
-    bat.frontTimes("ChaChing", 4);
-    bat.frontTimes("Flamingo", 2);
-    bat.frontTimes("Go", 5);
+    System.out.println(bat.frontTimes("ChaChing", 4));
+    System.out.println(bat.frontTimes("Flamingo", 2));
+    System.out.println(bat.frontTimes("Go", 5));
   }
 
 }
