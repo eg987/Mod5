@@ -28,6 +28,7 @@ public class ChallengeDriver {
     System.out.println(bat.sumDouble(7,3));
     System.out.println(bat.sumDouble(8, 8));
     System.out.println(bat.sumDouble(25,40));
+    System.out.println();
   }
 
 }
