@@ -42,4 +42,11 @@ public class CodingBat {
             return (valueA + valueB);
         }
     }
+    
+    public void displayDiff21Header() {
+        System.out.println("=======Challenge: diff21(n)=======\n"
+                + "if n <= 21, returns the absolute difference of n and 21,\n"
+                + "otherwise it returns double the difference of n and 21.");
+        System.out.println("==================================");
+    }
 }
