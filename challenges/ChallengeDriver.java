@@ -1,20 +1,23 @@
 package java111.challenges;
-/**Driver for testing and running challenge code
+
+/**
+ * Driver for testing and running challenge code
+ * 
  * @author eg987
  */
- 
- public class ChallengeDriver {
-   /**main method of ChallengeDriver
-    * @param args commandline arguments (not used)
-    */
-   public static void main(String[] args) {
-    
+
+public class ChallengeDriver {
+  /**
+   * main method of ChallengeDriver
+   * 
+   * @param args commandline arguments (not used)
+   */
+  public static void main(String[] args) {
+
     CodingBat bat = new CodingBat();
     System.out.println(bat.diff21(4));
     System.out.println(bat.diff21(21));
     System.out.println(bat.diff21(30));
-   }
+  }
 
-
-   
- }
+}
