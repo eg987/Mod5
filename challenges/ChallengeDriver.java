@@ -13,18 +13,21 @@ public class ChallengeDriver {
    * @param args commandline arguments (not used)
    */
   public static void main(String[] args) {
-    //diff21 header
-    
+    System.out.println("==================================\n"  
+            + "=====  CODINGBAT CHALLENGES  =====\n"
+            +  "==================================\n");
     CodingBat bat = new CodingBat();
+    //diff21
+    bat.displayDiff21Header();
     System.out.println(bat.diff21(4));
     System.out.println(bat.diff21(21));
     System.out.println(bat.diff21(30));
-    //diff21 header
-    System.out.println("=======Challenge: ()=======\n" 
-    + "if \n" 
-    + "otherwise .");
-    System.out.println("==================================");
-    
+    System.out.println();
+    //sumDouble
+    bat.displaySumDoubleHeader();
+    System.out.println(bat.sumDouble(7,3));
+    System.out.println(bat.sumDouble(8, 8));
+    System.out.println(bat.sumDouble(25,40));
   }
 
 }

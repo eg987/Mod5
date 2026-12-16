@@ -36,6 +36,7 @@ public class CodingBat {
      * @return sum of the two params, or 2 * the sum of the params
      */
     public int sumDouble(int valueA, int valueB) {
+        System.out.print("sumDouble(" + valueA + ", " + valueB + "): ");
         if (valueA == valueB) {
             return 2 * (valueA + valueB);
         } else {
@@ -47,6 +48,13 @@ public class CodingBat {
         System.out.println("=======Challenge: diff21(n)=======\n"
                 + "if n <= 21, returns the absolute difference of n and 21,\n"
                 + "otherwise it returns double the difference of n and 21.");
+        System.out.println("==================================");
+    }
+    
+    public void displaySumDoubleHeader() {
+        System.out.println("=======Challenge:sumDouble()=======\n"
+                + "if values A and B are different, returns the sum of (A + B)\n"
+                + "otherwise returns twice their sum.");
         System.out.println("==================================");
     }
 }
