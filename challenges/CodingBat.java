@@ -17,8 +17,7 @@ public class CodingBat {
      * @return difference of absolute value of 21 - n, or 2 * that difference
      */
     public int diff21(int n) {
-        System.out.println("diff21(); if n <= 21, returns the absolute difference of n and 21;\n" + 
-                "otherwise it returns double the difference of n and 21 ");
+        System.out.print("diff21("+ n + "): ");
         int difference = Math.abs(21 - n);
         if (n > 21) {
             return (2 * difference);
