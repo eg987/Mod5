@@ -81,11 +81,22 @@ doubleX("axxbb") → true
 doubleX("axaxax") → false
 doubleX("xxxxx") → true
 
--convert all input to lowercase, verify all characters
+
+#### design
+-convert all input to lowercase, verify all characters public String toLowerCase(Locale locale)
 -find first instance of x (get its index #, i)
 -get value of character in [i + 1]
 - return true if character in [i + 1].equals("x")/false if !.equals("x")
 
+
+-find first instance of x (get its index #, i) --> **public int indexOf(int ch)** public = availability of method, int is return type, rest is relevant to method
+    details: int char is the unicode int of a single character, but I pass a string letter: 'a', for example, and compiler makes it into char (unicode int for a char)
+
+-get value of character in [i + 1] **public char charAt(int index)**
+- return true if character in [i + 1].equals("x")/false if !.equals("x")
+inputString = input
+string.charAt(index)
+other: Character.isLetter() to verify whether it is a letter:
 ### frontTimes
 [https://codingbat.com/prob/p101475]
 Given a string and a non-negative int n, we'll say that the front of the string is the first 3 chars, or whatever is there if the string is less than length 3. Return n copies of the front;

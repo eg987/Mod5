@@ -9,7 +9,7 @@ package java111.challenges;
 public class CodingBat {
 
     /**
-     * diff21: Given an int n, return the absolute difference between n and 21,
+     * Challenge diff21: Given an int n, return the absolute difference between n and 21,
      * except return double the absolute difference if n is over 21.
      * diff21(19) → 2, diff21(10) → 11, diff21(21) → 0
      * 
@@ -27,7 +27,7 @@ public class CodingBat {
     }
 
     /**
-     * CodingBat WarmUp sumDouble
+     * Challenge CodingBat WarmUp sumDouble
      * Given two int values, returns their sum. Unless the two values are the same,
      * then returns double their sum.
      * 
@@ -42,6 +42,31 @@ public class CodingBat {
         } else {
             return (valueA + valueB);
         }
+    }
+    
+    /**
+     * Challenge: Given a string and a non-negative int n, (we'll say that the front
+     * of the string is the first 3 chars, or whatever is there if the string is
+     * less than length 3). Return n copies of the front;
+     * 
+     * @param str a string of chars
+     * @param n an int indicating the number of copies of the front 1-3 chars returned 
+     * @return the front section of the String str, repeated n times.
+     */
+    public String frontTimes(String str, int n) {
+
+    }
+    
+    /**
+     * Challenge:
+     * Given a string, return true if the first instance of "x" in the string is
+     * immediately followed by another "x".
+     * 
+     * @param str a string containing multiple "x"s
+     * @return true if the first instance of the char "x" or "X" is immediately followed by another "x" or "X"
+     */
+    boolean doubleX(String str) {
+
     }
     
     public void displayDiff21Header() {
