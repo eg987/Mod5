@@ -57,14 +57,18 @@ public class CodingBat {
      */
     public String frontTimes(String str, int n) {
         String input = str;
-        if (n >= 3) {
-            return input.substring(0, 2);
-        } else if (n > 0) {
-            int index2 = input.length();
-            String substring = input.substring(0, (index2));
-            return (substring.repeat(n));
+        if (n > 0) {
+            if (input.length() >= 3) {
+                return input.substring(0, 2);
+            } else if (input.length() > 0) {
+                int index2 = input.length();
+                String substring = input.substring(0, (index2));
+                return (substring.repeat(n));
+            } else {
+                return "Not enough letters in the String :(. Try again.";
+            }
         } else {
-            return "Not enough letters in the String :(. Try again.";
+            return "n must be greater than 0";
         }
     }
 
