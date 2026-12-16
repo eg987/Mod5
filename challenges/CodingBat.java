@@ -14,11 +14,11 @@ public class CodingBat {
   */
   public int diff21(int n) {
   int difference = Math.abs(21 - n);
-  if (n > 21) {
-    return (2 * difference);
+    if (n > 21) {
+      return (2 * difference);
+    }
+    else {
+      return difference;
+    }
   }
-  else {
-    return difference;
-  }
-}
 }
