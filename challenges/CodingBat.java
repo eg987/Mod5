@@ -56,7 +56,7 @@ public class CodingBat {
      * @return the front section of the String str, repeated n times.
      */
     public String frontTimes(String str, int n) {
-
+        return "hello";
     }
 
     /**
@@ -75,15 +75,18 @@ public class CodingBat {
         char target = 'x';
         char nextLetter = input.charAt(xIndexZero + 1);
         if (nextLetter == target) {
-            System.out.print((char) (nextLetter)); // debug line
+            System.out.print(input + ": Double 'xx' found starting at index #" + xIndexZero + ": 'x");
+            System.out.println((char) (nextLetter) + "'.");
+            
+            return true; // debug line
         } else {
-            System.out.print((char) (nextLetter)); // debug line
+            System.out.println(input + ": No double 'xx' found. First x starting at index #" + xIndexZero + "is not followed by another 'x'. ");
+             // debug line
             return false;
 
         }
 
     }
-
     public void displayDiff21Header() {
         System.out.println("=======Challenge: diff21(n)=======\n"
                 + "if n <= 21, returns the absolute difference of n and 21,\n"
