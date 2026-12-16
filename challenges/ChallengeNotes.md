@@ -1,4 +1,4 @@
-## Challenge Submission 
+# Challenge Submission 
 
 Tag your instructor so they receive an issue notification: @pawaitemadisoncollege
 
@@ -21,20 +21,23 @@ Tag your instructor so they receive an issue notification: @pawaitemadisoncolleg
 #### 1. What external resources did you use for this challenge?
 List anything that meaningfully helped you understand or complete your work.
 
-Warm-ups - nothing for logic help, course materials for formatting
+Warm-ups easy - nothing for logic help, course materials for formatting
+Warm-ups mid- coding bat resources for review/learning of new methods or operators (mod, various methods on object types)
+
 
 Examples: Java documentation, course materials, Stack Overflow, websites, videos, AI tools, classmates, tutors, code completion in VS Code, etc.
 
 
 #### 2. How did you use these resources?
 Briefly describe what you were trying to figure out and how the resource helped.
-
 Optional: Link to your AI conversation/history.
 
-Detailed in #1
+    Detailed in #1
 
 #### 3. What is one thing you understand better now because of the resources you used?
+Refreshed how to use mod %, not sure I've used that more than once or twice in a lab with java but used to use it with python a lot. 
 
+using a bunch of fun string methods, becoming more familiar with playing around exploring, finding, using new methods, and then knowing what methods and capabilities their are.
 
 
 ### AI Use
@@ -42,3 +45,52 @@ Detailed in #1
 | AI use | Guidance |
 | --- | --- |
 | ![No AI](../images/ai-category-2.png){width=100} | You may not use AI to write, revise, or document your reflection. Your responses must be entirely your own work.
+
+
+
+
+# Challenges completed/Designs
+
+## Warm-Up 1
+Simple warmup problems to get started
+
+### diff21()
+[https://codingbat.com/prob/p116624]
+Given an int n, return the absolute difference between n and 21, except return double the absolute difference if n is over 21.
+
+diff21(19) → 2
+diff21(10) → 11
+diff21(21) → 0
+
+### sumDouble()
+[https://codingbat.com/prob/p154485]
+Given two int values, return their sum. Unless the two values are the same, then return double their sum.
+
+sumDouble(1, 2) → 3
+sumDouble(3, 2) → 5
+sumDouble(2, 2) → 8
+
+## Warm-Up 2
+Medium warmup string/array loops
+
+### doubleX()
+[https://codingbat.com/prob/p186759]
+Given a string, return true if the first instance of "x" in the string is immediately followed by another "x"
+
+doubleX("axxbb") → true
+doubleX("axaxax") → false
+doubleX("xxxxx") → true
+
+-convert all input to lowercase, verify all characters
+-find first instance of x (get its index #, i)
+-get value of character in [i + 1]
+- return true if character in [i + 1].equals("x")/false if !.equals("x")
+
+### frontTimes
+[https://codingbat.com/prob/p101475]
+Given a string and a non-negative int n, we'll say that the front of the string is the first 3 chars, or whatever is there if the string is less than length 3. Return n copies of the front;
+
+
+frontTimes("Chocolate", 2) → "ChoCho"
+frontTimes("Chocolate", 3) → "ChoChoCho"
+frontTimes("Abc", 3) → "AbcAbcAbc"
